@@ -1,5 +1,4 @@
 /* All Common CSS Start Here */
-
 *{
     margin: 0;
     padding: 0;
@@ -20,6 +19,7 @@ a{
 /* All Common CSS End Here */
 
  /* Header Part Start Here */
+
 #headerPart{
     /* background-color: tomato; */
     padding: 48px 0;
@@ -50,7 +50,6 @@ a{
     padding-top: 163px;
     padding-bottom: 73px;
 }
-
 .bannerLeft h1{
   font-family: "Poppins", sans-serif;
   font-weight:700;
