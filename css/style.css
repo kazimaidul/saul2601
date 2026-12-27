@@ -13,7 +13,7 @@ a{
 .container{
     /* background-color: teal; */
     /* padding: 20px 0; */
-    width: 1320px;
+    width: 1200px;
     margin: 0 auto;
 }
 /* All Common CSS End Here */
@@ -23,7 +23,7 @@ a{
     /* background-color: tomato; */
     padding: 48px 0;
     background-color:#222831;
-   border: 1px solid rgba(238, 238, 238, 0.1);
+   border-bottom: 1px solid rgba(238, 238, 238, 0.1);
 }
 .headerContent{
     display:flex;
@@ -48,6 +48,18 @@ a{
     padding-top: 163px;
     padding-bottom: 73px;
 }
+
+.bannerLeft{
+    margin-top: 39px;
+    margin-left: 85px;
+    position: relative;
+}
+.bannerLeft img{
+    position: absolute;
+    top: 50px;
+    left: -90px;
+
+}
 .bannerLeft h1{
   font-family: "Poppins", sans-serif;
   font-weight:700;
@@ -60,4 +72,93 @@ a{
 .bannerLeft h1 span{
     color: #00ADB5;
 }
+
+.bannerButton {
+      display: flex;
+      flex-direction: row;
+      gap: 24px;
+      margin-top: 48px;
+}
+.bannerButton button{
+     padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+.bannerButton button:hover{
+    background-color: rgba(57, 62, 70, 0.75);
+    transition: linear all .3s;
+}
+.bannerContent{
+    display: flex;
+    gap: 48px;
+}
 /* Banner Part End here */
+ /* About Part Start */
+ #aboutPart{
+    background-color : #222831;
+    padding-top: 230px;
+    padding-bottom: 69px;
+}
+
+.aboutLeft{
+    margin-top: 26px;
+    position: relative;
+
+}
+.aboutLeft h2{
+  font-family: "Poppins", sans-serif;
+  font-weight:700;
+  font-size: 64px;
+  color: #EEEEEE;
+  padding-bottom: 10px;
+} 
+.aboutLeft h2 span{
+    color: #00ADB5;
+    
+}
+
+.aboutLeft p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 75%;
+    width: 389px;
+}
+.aboutLeft p span{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    color: white;
+    opacity: 100%;
+}
+
+.aboutContent {
+    display: flex;
+    gap: 179px;
+} 
+.light{
+    position: absolute;
+    top: 9px;
+    right: -27px;
+}
+.music{
+    position: absolute;
+    top: -75px;
+}
+.victor{
+    position: absolute;
+    left: 161px;
+    bottom: 65px;
+
+}
+
+
+
+ /* About Part End */
