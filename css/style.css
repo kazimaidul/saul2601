@@ -105,6 +105,7 @@ a{
     background-color : #222831;
     padding-top: 230px;
     padding-bottom: 69px;
+    border-bottom: 1px solid rgba(238, 238, 238, 0.1);
 }
 
 .aboutLeft{
