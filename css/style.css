@@ -159,7 +159,60 @@ a{
     bottom: 65px;
 
 }
+/* About Part End */
+ /* My recent Work Part Start */
+ #myWork{
+    background-color : #222831;
+}
+.myworkcontent{
+   position: relative;
+}
+ .myWorkimg img {
+    padding-top: 132px;
+}
+.recentWork {
+    position: absolute;
+    top: 400px;
+    left: 117px;
+}
+.recentWork h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #EEEEEE;
+    width: 540px;
+}
+.recentWork h3 span{
+    color: #00ADB5;
+}
+.buttonWork {
+    position: absolute;
+    top: 512px;
+    left: 117px;
+    display: flex;
+    gap: 16px;
+}
+.buttonWork button{
+    padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.buttonWork button:hover{
+
+    background-color: rgba(57, 62, 70, 0.5);
+    transition: linear all .3s;
+}
 
 
 
- /* About Part End */
+
+
+   /* My recent Work Part End */
