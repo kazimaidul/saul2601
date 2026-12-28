@@ -210,5 +210,22 @@ a{
     background-color: rgba(57, 62, 70, 0.5);
     transition: linear all .3s;
 }
+.box{
+    position: absolute;
+    top: 607px;
+    right: 120px;
+    left: 120px;
+    bottom: 230px;
+    width: 1200px;
+    height: 280px;
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+}
+
+.box img{
+    width: 368px;
+    height: 280px;
+}
 
 /* My recent Work Part End */
