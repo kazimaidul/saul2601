@@ -221,11 +221,13 @@ a{
     display: flex;
     flex-direction: row;
     gap: 48px;
+    
 }
 
 .box img{
     width: 368px;
     height: 280px;
+    cursor: pointer;
 }
 
 /* My recent Work Part End */
