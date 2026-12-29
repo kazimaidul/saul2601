@@ -223,10 +223,56 @@ a{
     gap: 48px;
     
 }
-
-.box img{
+.box a img{
     width: 368px;
     height: 280px;
 }
-
 /* My recent Work Part End */
+/* send messsage part start */
+#sendMessage{
+    background-color : #222831;
+    padding-top: 60px;
+    padding-bottom: 849px;
+}
+
+.messageContent{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.keybord {
+    position: absolute;
+    left: 820px;
+}
+
+.messageLeft h4{
+    position: absolute;
+    top: 258px;
+    left: 96px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 80px;
+    color:#EEEEEE;
+    width: 498px;
+}
+.messageLeft h4 span{
+    color: #00ADB5;
+}
+
+.groupimg{
+    position: absolute;
+    top: 408px;
+    left: 302px;
+}
+
+.vitorTwo{
+    position: absolute;
+    top:490px;
+    left:118px ;
+}
+
+      
+
+    /* send messsage part End */
