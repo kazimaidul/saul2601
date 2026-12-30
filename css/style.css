@@ -352,7 +352,7 @@ form label{
 }
   /* send messsage part End */
 
-  /* fotter part start */
+  /* footer part start */
   #fotterPart{
     background-color : #222831;
     padding-top: 100px;
@@ -419,8 +419,7 @@ form label{
     /* background-color: red; */
     display: flex;
     flex-direction: row;
-    
-  }
+}
 
   .boxTwo img{
     padding-right: 24px;
@@ -431,8 +430,7 @@ form label{
     top: 250px;
     right: 0;
   }
-
-  .boxThree h5{
+ .boxThree h5{
     margin-top: 38px;
     margin-bottom: 38px;
     margin-left: 48px;
@@ -442,4 +440,4 @@ form label{
     color:#EEEEEE;
   }
 
-    /* fotter part end */
+    /* footer part end */
