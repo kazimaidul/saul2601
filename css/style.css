@@ -68,7 +68,7 @@ a{
   color: #FFFFFF;
   width: 586px;
 }
-
+ 
 .bannerLeft h1 span{
     color: #00ADB5;
 }
@@ -163,34 +163,33 @@ a{
  /* My recent Work Part Start */
  #myWork{
     background-color : #222831;
+    background-image: url("../images/myworkback.png");
+    padding-top: 268px;
+    padding-bottom: 367px;
+    margin-top: 132px;
+ }
+ 
+ body {
+    background-color: #222831;
 }
-.myworkcontent{
-   position: relative;
-}
- .myWorkimg img {
-    padding-top: 132px;
-}
-.recentWork {
-    position: absolute;
-    top: 400px;
-    left: 117px;
-}
-.recentWork h3 {
+.myworkcontent h3{
     font-family: "Poppins", sans-serif;
     font-weight: 700;
     font-size: 64px;
     color: #EEEEEE;
-    width: 540px;
+    line-height: 96px;
+    margin-bottom: 10px;
 }
-.recentWork h3 span{
+
+.myworkcontent h3 span{
     color: #00ADB5;
 }
 .buttonWork {
-    position: absolute;
-    top: 512px;
-    left: 117px;
+    
     display: flex;
+    flex-direction: row;
     gap: 16px;
+    margin-top: 16px;
 }
 .buttonWork button{
     padding: 10px 32px;
@@ -211,63 +210,162 @@ a{
     transition: linear all .3s;
 }
 .box{
-    position: absolute;
-    top: 607px;
-    right: 120px;
-    left: 120px;
-    bottom: 230px;
-    width: 1200px;
-    height: 280px;
     display: flex;
-    flex-direction: row;
-    gap: 48px;
-    
+     flex-direction: row;
+     gap: 48px;
+     margin-top: 48px;
 }
-.box a img{
+.box img {
     width: 368px;
     height: 280px;
+    object-fit: cover;
 }
 /* My recent Work Part End */
 /* send messsage part start */
 #sendMessage{
     background-color : #222831;
-    padding-top: 60px;
-    padding-bottom: 849px;
-}
-.messageContent{
+    padding: 258px 0;
     position: relative;
-    display: flex;
-    flex-direction: row;
+    border-bottom: 1px solid rgba(238, 238, 238, 0.1);
 }
-.keybord {
+.keyboard {
     position: absolute;
-    left: 820px;
+    top: 60px;
+    left: 1300px;
+}
+
+.mail{
+    position: absolute;
+    bottom: 170px;
+    right: 400px;
+}
+
+.messageLeft{
+    position: relative;
+    width: 600px;
+    /* width: 50%; */
 }
 .messageLeft h4{
-    position: absolute;
-    top: 258px;
-    left: 96px;
     font-family: "Poppins", sans-serif;
     font-weight: 700;
     font-size: 64px;
     line-height: 80px;
     color:#EEEEEE;
-    width: 498px;
+    width: 600px;
 }
 .messageLeft h4 span{
     color: #00ADB5;
 }
-.groupimg{
-    position: absolute;
-    top: 408px;
-    left: 302px;
+.messageLeft .groupimg {
+   margin-left: 206px;
 }
-.vitorTwo{
+ .vitorimg {
     position: absolute;
-    top:490px;
-    left:118px ;
+    top:240px;
+    left:40px;
+}
+.messageContent{
+    display: flex;
+    gap: 48px;
 }
 
-      
+form label{
+    display: block;
+}
+ .contactFlex{
+    display: flex;
+    column-gap: 24px;
+    margin-bottom: 24px;
+    /* flex-wrap: wrap; */
+ }
+.name input,
+.email input{
+    width: 288px;
+    background-color: #393E46;
+    opacity: 50%;
+    padding: 16px 0 16px 24px;
+    border: none;
+    border-radius: 16px;
+}
+.name input::placeholder{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    opacity: 50%;
+}
+.email input::placeholder{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    opacity: 50%;
+}
+.name label,
+.email label{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    margin-bottom: 10px;
+}
 
-    /* send messsage part End */
+.messageBox textarea{
+    background-color: #393E46;
+    opacity: 50%;
+    border: none;
+}
+
+.messageBox label{
+     font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+}
+
+.messageBox textarea::placeholder {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 50%;
+}
+.sendMessage button{
+     padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    margin-top: 24px;
+}
+.bannerButton button:hover{
+    background-color: rgba(57, 62, 70, 0.75);
+    transition: linear all .3s;
+}
+.sendMessage button i{
+    margin-left: 12px;
+}
+  /* send messsage part End */
+
+  /* fotter part start */
+  #fotterPart{
+    background-color : #222831;
+    padding-top: 100px;
+    padding-bottom: 250px;
+    padding-left: 350px;
+    position: relative;
+  }
+
+  .boxOne{
+    position: absolute;
+    left: 860px;
+    background-color: red;
+    width: 475px;
+    height: 48px;
+  }
+    /* fotter part end */
