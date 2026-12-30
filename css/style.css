@@ -360,8 +360,7 @@ form label{
     padding-left: 350px;
     position: relative;
   }
-
-  .boxOne{
+.boxOne{
     position: absolute;
     left: 860px;
     background-color: red;
